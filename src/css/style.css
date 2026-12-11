@@ -40,7 +40,7 @@
   padding-top: clamp(0rem, 5vw, 3.2rem);
 
   .home-image {
-    width: clamp(30rem, 50%, 40rem);
+    width: clamp(20rem, 50%, 30rem);
   }
 
   .home-title {
@@ -369,7 +369,7 @@ header {
     align-items: center;
 
     .logo {
-      width: 18rem;
+      width: 8rem;
     }
 
     ul {
